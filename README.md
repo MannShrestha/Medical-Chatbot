@@ -1,4 +1,4 @@
-# Medical-Chatbot
+# Medical-Chatbot - RAG based
 
 ## How to run?
 
