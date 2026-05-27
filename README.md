@@ -46,5 +46,5 @@ Techstack Used:
 - Python
 - LangChain
 - Flask
-- GPT
+- GPT or Gemini or Groq
 - Pinecone
